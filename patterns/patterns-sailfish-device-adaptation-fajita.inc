@@ -107,6 +107,7 @@ Requires: bluebinder
 # NFC for devices using Android 8 or newer as base
 Requires: nfcd-binder-plugin
 Requires: jolla-settings-system-nfc
+Requires: nfcd-mce-plugin
 
 %description -n patterns-sailfish-device-adaptation-fajita
 Pattern with packages for fajita HW Adaptation
